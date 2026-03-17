@@ -1,0 +1,7 @@
+node_modules/
+android/app/build/
+android/.gradle/
+ios/Pods/
+*.log
+.DS_Store
+*.apk
